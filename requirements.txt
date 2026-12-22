@@ -1,0 +1,13 @@
+# Python 3.11.9
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.9.1
+# torch (version usada: 2.5.1+cu121): instalar aparte, elegir UNA de las dos
+#   CPU:       pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+#   CUDA 12.1: pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+onnx==1.23.0
+onnxruntime==1.30.0
+skl2onnx==1.20.0
+openpyxl==3.1.5
+matplotlib==3.10.9
